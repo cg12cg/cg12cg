@@ -6,8 +6,8 @@
 
 ### ✦　[行星 · Planet](https://github.com/cg12cg/planet)
 
-一款 Windows 上的 AI 影像创作工作台。从第一行剧本到一组分镜，在同一个项目里管理角色参考、生成任务和作品。
+**v1.4.0**　·　Windows AI 影像创作工作台，现已支持无限画布和提示词资产库。从第一行剧本到一组分镜，在同一个项目里管理角色参考、生成任务和作品。
 
-[![行星分镜导演台实机预览](https://raw.githubusercontent.com/cg12cg/planet/main/screenshots/director.png)](https://github.com/cg12cg/planet)
+[![行星无限画布实机预览](https://raw.githubusercontent.com/cg12cg/planet/main/screenshots/canvas.png)](https://github.com/cg12cg/planet)
 
 **[查看工作台与实机截图](https://github.com/cg12cg/planet)**　　[下载 Windows 最新版 ↗](https://github.com/cg12cg/planet/releases/latest)
