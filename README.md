@@ -1,16 +1,13 @@
-## Hi there 👋
+![CG12CG · Creative tools](orbit.svg)
 
-<!--
-**cg12cg/cg12cg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 你好，我是 CG12CG
 
-Here are some ideas to get you started:
+我在做面向影像创作者的桌面工具。最近在研究怎样把剧本里的角色、场景和镜头，变成能反复调整的 ComfyUI 工作流。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✦　[行星 · Planet](https://github.com/cg12cg/planet)
+
+一款 Windows 上的 AI 影像创作工作台。从第一行剧本到一组分镜，在同一个项目里管理角色参考、生成任务和作品。
+
+[![行星分镜导演台实机预览](https://raw.githubusercontent.com/cg12cg/planet/main/screenshots/director.png)](https://github.com/cg12cg/planet)
+
+**[查看工作台与实机截图](https://github.com/cg12cg/planet)**　　[下载 Windows 最新版 ↗](https://github.com/cg12cg/planet/releases/latest)
