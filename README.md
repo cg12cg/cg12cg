@@ -6,7 +6,7 @@
 
 ### ✦　[行星 · Planet](https://github.com/cg12cg/planet)
 
-**v1.7.0**　·　Windows AI 影像创作工作台，现已支持MiniMax H3 创作中心、镜头批量提交和右键资源管理。从第一行剧本到一组分镜，在同一个项目里管理角色参考、生成任务和作品。
+**v1.8.0**　·　Windows AI 影像创作工作台，现已支持自定义侧栏、独立工作区布局与 MiniMax H3 镜头批量生成。从第一行剧本到一组分镜，在同一个项目里管理角色参考、生成任务和作品。
 
 [![行星无限画布实机预览](https://raw.githubusercontent.com/cg12cg/planet/main/screenshots/canvas.png)](https://github.com/cg12cg/planet)
 
