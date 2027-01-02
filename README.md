@@ -1,8 +1,8 @@
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/cg12cg/cg12cg/main/vertical.svg"><img width="100%" src="https://raw.githubusercontent.com/cg12cg/cg12cg/main/orbit.svg" alt="CG12CG · AI 影像与创作工具开发者。蓝色日食下，一名旅人遥望山脊上的橙色星环。"></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/cg12cg/cg12cg/main/vertical.svg"><img width="100%" src="https://raw.githubusercontent.com/cg12cg/cg12cg/main/orbit.svg" alt="流星 · AI 影像与创作工具开发者。蓝色日食下，一名旅人遥望山脊上的橙色星环。"></picture>
 
-### [🪐 进入 3D 个人网站 ↗](https://cg12cg.github.io/)　·　[作品墙](https://cg12cg.github.io/#works)　·　[下载中心](https://cg12cg.github.io/#download)
+### [☄️ 进入流星的个人空间 ↗](https://cg12cg.github.io/)　·　[驾驶飞船](https://cg12cg.github.io/#galaxy)　·　[模型展厅](https://cg12cg.github.io/#echo)　·　[作品墙](https://cg12cg.github.io/#works)　·　[下载中心](https://cg12cg.github.io/#download)
 
-## 你好，我是 CG12CG
+## 你好，我是流星
 
 我写代码，也用 AI 做影像。我正在开发 **行星 · Planet**，一款 Windows 上的 AI 影像创作工具。
 
